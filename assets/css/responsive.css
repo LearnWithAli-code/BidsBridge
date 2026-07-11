@@ -1,0 +1,53 @@
+/* ==========================================================================
+   BIDSBRIDGE — RESPONSIVE RULES
+   Breakpoints: 1440 / 1024 / 768 / 425 / 375 / 320
+   ========================================================================== */
+
+@media (max-width:1080px){
+  nav.links{display:none}
+  .nav-search{display:none}
+  .header-actions .btn-outline{display:none}
+  .burger{display:flex}
+}
+
+@media (max-width:1024px){
+  section{padding:88px 0}
+  .cards-3{grid-template-columns:1fr 1fr}
+}
+
+@media (max-width:768px){
+  section{padding:72px 0}
+  .section-head{margin-bottom:40px}
+  .footer-grid{grid-template-columns:1fr}
+  .cards-3,.cards-2{grid-template-columns:1fr}
+  .page-hero{padding:56px 0 64px}
+}
+
+@media (max-width:560px){
+  .header-actions .btn span.long{display:none}
+  .wa-btn{width:36px;height:36px}
+  .header-actions{gap:6px}
+  .nav-inner{padding:8px 8px 8px 16px;border-radius:16px}
+  .brand{font-size:1.05rem}
+  .brand .mark{width:32px;height:32px}
+}
+
+@media (max-width:425px){
+  .wrap{padding:0 18px}
+  .footer-bottom{padding:28px 18px}
+  .cta-band{padding:76px 0}
+}
+
+@media (max-width:375px){
+  .btn{padding:13px 22px;font-size:.87rem}
+  .section-head h2{font-size:1.7rem}
+}
+
+@media (max-width:320px){
+  .wrap{padding:0 14px}
+  .nav-inner{padding:7px 7px 7px 12px}
+  .header-actions .btn{padding:9px 14px;font-size:.8rem}
+}
+
+/* Guard against any accidental horizontal scroll */
+html,body{max-width:100%;overflow-x:hidden}
